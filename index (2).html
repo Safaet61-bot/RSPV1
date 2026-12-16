@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Safaet &amp; Rinvi — Wedding Reception</title>
+<meta name="claude:search" content="A Bengali-English digital wedding reception invitation card for Safaet and Rinvi, held 21 December 2026 in Gaibandha, Bangladesh. It opens with a wax-sealed envelope animation, then shows a hand-drawn cartoon couple under a floral arch, the two families names, a live countdown, venue details, a map and an RSVP form. Also called a biye / bou-bhat invitation, shaadi e-invite or online wedding card.">
+<meta name="description" content="বৌভাত অনুষ্ঠানের সাদর আমন্ত্রণ — ২১ ডিসেম্বর ২০২৬, গ্রুমস প্যালেস, থানাপাড়া, গাইবান্ধা।">
+<meta name="theme-color" content="#5E1420">
+<meta property="og:title" content="Safaet &amp; Rinvi — Wedding Reception">
+<meta property="og:description" content="২১ ডিসেম্বর ২০২৬ • গ্রুমস প্যালেস, থানাপাড়া, গাইবান্ধা">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Hind+Siliguri:wght@300;400;500;600;700&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+<style>
+/* ============================================================
+   THEME
+   ============================================================ */
+:root{
+  --maroon:#5E1420;
+  --maroon-2:#7B1E2B;
+  --maroon-deep:#3A0B14;
+  --gold:#C8A24A;
+  --gold-lt:#F2DCA6;
+  --gold-dp:#9A7526;
+  --cream:#FDF6EA;
+  --cream-2:#F6EADA;
+  --ink:#3B2418;
+  --emerald:#1E5A4C;
+  --rose:#D98A8A;
+  --shadow:0 18px 50px rgba(58,11,20,.16);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --script:'Great Vibes',cursive;
+  --bn:'Hind Siliguri','Noto Sans Bengali','Noto Serif Bengali',sans-serif;
+  --bn-serif:'Tiro Bangla','Noto Serif Bengali','Hind Siliguri',serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--serif);
+  background:var(--cream);
+  color:var(--ink);
+  overflow-x:hidden;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+body.locked{overflow:hidden;height:100vh}
+.bn{font-family:var(--bn)}
+.bn-s{font-family:var(--bn-serif)}
+
+/* paper texture + soft vignette */
+body::before{
+  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 20% 0%,rgba(200,162,74,.16),transparent 55%),
+    radial-gradient(ellipse at 85% 15%,rgba(94,20,32,.10),transparent 50%),
+    radial-gradient(ellipse at 50% 100%,rgba(94,20,32,.12),transparent 60%);
+}
+body::after{
+  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   PETAL CANVAS
+   ============================================================ */
+#petals{position:fixed;inset:0;z-index:1;pointer-events:none}
+
+/* ============================================================
+   ENVELOPE / OPENING SCREEN
+   ============================================================ */
+#gate{
+  position:fixed;inset:0;z-index:60;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(18px,4vw,34px);
+  background:
+    radial-gradient(circle at 50% 35%,#7B1E2B 0%,#5E1420 45%,#3A0B14 100%);
+  transition:opacity 1.05s ease,visibility 1.05s;
+  padding:24px;text-align:center;
+}
+#gate.open{opacity:0;visibility:hidden}
+#gate .glow{
+  position:absolute;width:min(130vw,900px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,220,166,.20),transparent 62%);
+  animation:breathe 7s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.14);opacity:1}}
+
+.mandala{
+  position:absolute;border:1px solid rgba(242,220,166,.22);border-radius:50%;
+  pointer-events:none;
+}
+.mandala.m1{width:min(86vw,560px);aspect-ratio:1;animation:spin 46s linear infinite}
+.mandala.m2{width:min(104vw,700px);aspect-ratio:1;border-style:dashed;animation:spin 72s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.envelope{
+  position:relative;width:min(84vw,330px);aspect-ratio:1.52/1;z-index:2;
+  filter:drop-shadow(0 26px 44px rgba(0,0,0,.42));
+  animation:floaty 5.5s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.env-body{
+  position:absolute;inset:0;border-radius:10px;
+  background:linear-gradient(160deg,#FDF6EA,#EFDFC6);
+  border:1px solid rgba(200,162,74,.75);
+}
+.env-pocket{
+  position:absolute;inset:0;border-radius:10px;overflow:hidden;
+}
+.env-pocket::before,.env-pocket::after{
+  content:'';position:absolute;bottom:0;width:62%;height:100%;
+  background:linear-gradient(135deg,#F6EADA,#E6D2B4);
+}
+.env-pocket::before{left:0;clip-path:polygon(0 0,0 100%,100% 100%)}
+.env-pocket::after{right:0;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.env-flap{
+  position:absolute;top:0;left:0;width:100%;height:62%;
+  background:linear-gradient(170deg,#7B1E2B,#5E1420);
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  transform-origin:top center;transform:rotateX(0deg);
+  transition:transform .95s cubic-bezier(.65,-.25,.3,1.3);
+  border-radius:10px 10px 0 0;z-index:4;
+}
+#gate.anim .env-flap{transform:rotateX(178deg)}
+.seal{
+  position:absolute;top:52%;left:50%;transform:translate(-50%,-50%);
+  width:72px;height:72px;border-radius:50%;z-index:5;
+  background:radial-gradient(circle at 34% 30%,#9E2436,#5E1420 62%,#3A0B14);
+  box-shadow:0 8px 22px rgba(0,0,0,.45),inset 0 2px 6px rgba(255,255,255,.22);
+  display:grid;place-items:center;
+  font-family:var(--script);font-size:30px;color:var(--gold-lt);
+  transition:transform .5s ease,opacity .5s ease;
+}
+#gate.anim .seal{transform:translate(-50%,-50%) scale(.2) rotate(140deg);opacity:0}
+.env-card{
+  position:absolute;left:8%;width:84%;height:84%;bottom:8%;
+  background:linear-gradient(170deg,#FFFCF6,#F7EBD8);
+  border:1px solid rgba(200,162,74,.6);border-radius:6px;
+  display:grid;place-items:start center;padding-top:7%;z-index:3;
+  transform:translateY(0);transition:transform 1s cubic-bezier(.2,.9,.25,1) .35s;
+  box-shadow:0 -4px 16px rgba(0,0,0,.08);
+}
+#gate.anim .env-card{transform:translateY(-58%)}
+.env-card span{font-family:var(--script);font-size:clamp(20px,5.6vw,30px);color:var(--maroon)}
+
+.gate-sub{
+  z-index:2;color:var(--gold-lt);font-family:var(--bn);
+  font-size:clamp(14px,3.6vw,17px);letter-spacing:.04em;opacity:.92;
+}
+.gate-names{
+  z-index:2;font-family:var(--script);color:#fff;
+  font-size:clamp(34px,10vw,62px);line-height:1.1;
+  text-shadow:0 2px 24px rgba(0,0,0,.4);
+}
+.gate-names small{display:block;font-family:var(--serif);font-size:.3em;letter-spacing:.42em;
+  color:var(--gold-lt);text-transform:uppercase;margin-top:10px;text-shadow:none}
+.btn-open{
+  z-index:2;margin-top:6px;cursor:pointer;border:0;
+  padding:15px 38px;border-radius:999px;
+  background:linear-gradient(135deg,var(--gold-lt),var(--gold),var(--gold-dp));
+  color:var(--maroon-deep);font-family:var(--bn);font-weight:600;
+  font-size:clamp(15px,4vw,17px);letter-spacing:.02em;
+  box-shadow:0 14px 34px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.65);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.btn-open:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 20px 44px rgba(0,0,0,.5)}
+.btn-open:active{transform:scale(.97)}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+main{position:relative;z-index:2;opacity:0;transition:opacity 1s ease .25s}
+main.show{opacity:1}
+section{padding:clamp(56px,11vw,110px) 20px;position:relative}
+.wrap{max-width:860px;margin:0 auto;width:100%}
+.center{text-align:center}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+
+h2.title{
+  font-family:var(--bn-serif);font-weight:400;
+  font-size:clamp(26px,6.6vw,40px);color:var(--maroon);line-height:1.4;
+}
+h2.title .en{display:block;font-family:var(--serif);font-size:.42em;
+  letter-spacing:.4em;text-transform:uppercase;color:var(--gold-dp);margin-top:12px}
+
+/* ornamental divider */
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 34px;max-width:320px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.orn svg{width:26px;height:26px;color:var(--gold);flex:none}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:10px;padding-top:70px;padding-bottom:70px;
+  text-align:center;overflow:hidden;
+}
+.hero-arch{
+  position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:min(120vw,760px);aspect-ratio:1;z-index:-1;opacity:.5;
+  background:radial-gradient(circle at 50% 42%,rgba(200,162,74,.26),transparent 60%);
+}
+.bismillah{
+  font-size:clamp(19px,5.2vw,27px);color:var(--maroon-2);
+  font-family:'Tiro Bangla',serif;direction:rtl;letter-spacing:.01em;
+  margin-bottom:6px;
+}
+.hero .kicker{
+  font-family:var(--bn);font-size:clamp(13px,3.4vw,16px);
+  color:var(--gold-dp);letter-spacing:.06em;
+}
+.couple-art{width:min(88vw,420px);margin:6px auto 2px;display:block}
+
+.names{margin-top:4px}
+.names .n{
+  font-family:var(--script);line-height:1.02;
+  font-size:clamp(42px,13vw,86px);
+  background:linear-gradient(100deg,var(--gold-dp) 0%,var(--gold) 22%,#FFF3D2 42%,var(--gold) 60%,var(--gold-dp) 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 7s linear infinite;
+  filter:drop-shadow(0 2px 2px rgba(94,20,32,.18));
+}
+@keyframes shimmer{to{background-position:220% 0}}
+.names .amp{
+  font-family:var(--script);font-size:clamp(26px,7vw,44px);color:var(--maroon-2);
+  display:block;margin:-2px 0;opacity:.85;
+}
+.names .bnname{font-family:var(--bn-serif);color:var(--maroon);
+  font-size:clamp(15px,4.2vw,20px);margin-top:14px;letter-spacing:.01em}
+
+.hero .tag{
+  font-family:var(--serif);letter-spacing:.42em;text-transform:uppercase;
+  font-size:clamp(11px,3vw,14px);color:var(--maroon-2);margin-top:20px;
+}
+.datechip{
+  margin-top:20px;display:inline-flex;align-items:center;gap:16px;
+  padding:14px 26px;border-radius:999px;
+  background:rgba(255,255,255,.62);backdrop-filter:blur(8px);
+  border:1px solid rgba(200,162,74,.5);box-shadow:var(--shadow);
+}
+.datechip b{font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.6vw,22px);color:var(--maroon)}
+.datechip s{text-decoration:none;width:1px;height:26px;background:rgba(200,162,74,.6)}
+.datechip span{font-family:var(--bn);font-size:clamp(12px,3.2vw,14px);color:var(--ink)}
+
+.scrollcue{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:7px;
+  font-family:var(--bn);font-size:12px;color:var(--gold-dp);letter-spacing:.08em}
+.scrollcue i{display:block;width:1px;height:38px;background:linear-gradient(var(--gold),transparent);
+  animation:drop 1.9s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(.2);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}
+  51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(.2);transform-origin:bottom}}
+
+/* ============================================================
+   CARDS / GLASS
+   ============================================================ */
+.card{
+  background:rgba(255,255,255,.66);backdrop-filter:blur(10px);
+  border:1px solid rgba(200,162,74,.42);border-radius:20px;
+  padding:clamp(22px,5.5vw,36px);box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+  transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;
+}
+.card::before{
+  content:'';position:absolute;inset:7px;border-radius:14px;
+  border:1px solid rgba(200,162,74,.26);pointer-events:none;
+}
+.card .corner{position:absolute;width:30px;height:30px;color:var(--gold);opacity:.75}
+.card .c1{top:9px;left:9px}.card .c2{top:9px;right:9px;transform:scaleX(-1)}
+.card .c3{bottom:9px;left:9px;transform:scaleY(-1)}.card .c4{bottom:9px;right:9px;transform:scale(-1)}
+
+.grid2{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:720px){.grid2{grid-template-columns:1fr 1fr;gap:26px}}
+
+.fam h3{font-family:var(--bn);font-size:13px;letter-spacing:.14em;color:var(--gold-dp);
+  text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.fam p{font-family:var(--bn-serif);font-size:clamp(16px,4.3vw,19px);color:var(--maroon);line-height:1.9}
+.fam p span{display:block;font-family:var(--bn);font-size:.72em;color:var(--ink);opacity:.72;letter-spacing:.02em}
+.fam .rel{font-family:var(--bn);font-size:13px;color:var(--ink);opacity:.66;margin-top:14px;font-style:normal}
+
+/* quote */
+.quote-box{text-align:center;max-width:620px;margin:0 auto}
+.quote-box .ar{font-family:'Tiro Bangla',serif;direction:rtl;font-size:clamp(18px,4.8vw,25px);
+  color:var(--maroon);line-height:2.1}
+.quote-box .tr{font-family:var(--bn);font-size:clamp(14px,3.8vw,16.5px);color:var(--ink);
+  opacity:.86;margin-top:16px;line-height:1.95}
+.quote-box .src{font-family:var(--serif);letter-spacing:.3em;font-size:12px;
+  text-transform:uppercase;color:var(--gold-dp);margin-top:14px}
+
+/* ============================================================
+   COUNTDOWN
+   ============================================================ */
+.cd{display:flex;justify-content:center;gap:clamp(8px,2.6vw,18px);flex-wrap:wrap;margin-top:6px}
+.cd .u{
+  min-width:clamp(66px,19vw,96px);padding:16px 8px;border-radius:16px;
+  background:linear-gradient(165deg,var(--maroon-2),var(--maroon));
+  color:var(--gold-lt);box-shadow:0 14px 30px rgba(94,20,32,.3);
+  border:1px solid rgba(242,220,166,.3);
+}
+.cd .u b{display:block;font-family:var(--serif);font-weight:500;
+  font-size:clamp(26px,7.4vw,40px);line-height:1;color:#fff}
+.cd .u span{display:block;font-family:var(--bn);font-size:11.5px;letter-spacing:.08em;margin-top:8px;opacity:.85}
+.cd-done{font-family:var(--bn-serif);color:var(--maroon);font-size:clamp(18px,5vw,24px)}
+
+/* ============================================================
+   EVENT DETAILS
+   ============================================================ */
+.det{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.det{grid-template-columns:repeat(3,1fr)}}
+.det .box{
+  text-align:center;padding:26px 16px;border-radius:18px;
+  background:rgba(255,255,255,.6);border:1px solid rgba(200,162,74,.4);
+  box-shadow:0 10px 26px rgba(58,11,20,.08);
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.det .box:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(58,11,20,.14)}
+.det .box svg{width:32px;height:32px;color:var(--maroon-2);margin-bottom:10px}
+.det .box h4{font-family:var(--bn);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold-dp);font-weight:600;margin-bottom:8px}
+.det .box p{font-family:var(--bn-serif);font-size:clamp(15px,4vw,18px);color:var(--maroon);line-height:1.75}
+.det .box p em{display:block;font-style:normal;font-family:var(--bn);font-size:.78em;color:var(--ink);opacity:.72;margin-top:4px}
+
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;cursor:pointer;
+  padding:13px 26px;border-radius:999px;border:1px solid var(--gold);
+  background:transparent;color:var(--maroon);text-decoration:none;
+  font-family:var(--bn);font-size:14.5px;font-weight:500;
+  transition:all .28s ease;
+}
+.btn:hover{background:var(--maroon);color:var(--gold-lt);border-color:var(--maroon);transform:translateY(-2px)}
+.btn svg{width:17px;height:17px}
+.btn.solid{background:linear-gradient(135deg,var(--maroon-2),var(--maroon));color:var(--gold-lt);border-color:transparent}
+.btn.solid:hover{filter:brightness(1.14);transform:translateY(-2px)}
+
+/* map */
+.mapwrap{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(200,162,74,.5);
+  box-shadow:var(--shadow);line-height:0;background:#eee;
+}
+.mapwrap iframe{width:100%;height:clamp(240px,52vw,380px);border:0;display:block}
+
+/* ============================================================
+   CONTACT CARDS
+   ============================================================ */
+.contacts{display:grid;gap:18px;grid-template-columns:1fr;max-width:600px;margin:0 auto}
+@media(min-width:760px){.contacts{grid-template-columns:1fr 1fr;max-width:860px}}
+.ccard{
+  background:rgba(255,255,255,.68);backdrop-filter:blur(10px);
+  border:1px solid rgba(200,162,74,.45);border-radius:20px;
+  padding:clamp(24px,5.4vw,32px) clamp(16px,4vw,26px);
+  box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.ccard:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(58,11,20,.18)}
+.ccard::before{content:'';position:absolute;inset:7px;border-radius:14px;
+  border:1px solid rgba(200,162,74,.24);pointer-events:none}
+.ccard .role{display:block;font-family:var(--bn);font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold-dp);font-weight:600}
+.ccard .who{display:block;font-family:var(--bn-serif);font-size:clamp(16px,4.2vw,19px);
+  color:var(--maroon);margin-top:12px;line-height:1.5}
+.ccard .who em{display:block;font-style:normal;font-family:var(--serif);
+  font-size:.8em;letter-spacing:.06em;color:var(--ink);opacity:.62;margin-top:2px}
+.ccard .num{
+  display:inline-block;margin:16px 0 2px;text-decoration:none;direction:ltr;unicode-bidi:isolate;
+  font-family:var(--serif);font-weight:600;font-variant-numeric:tabular-nums;
+  font-size:clamp(25px,7.2vw,33px);letter-spacing:.055em;color:var(--maroon-2);
+  transition:color .25s ease;
+}
+.ccard .num:hover{color:var(--maroon)}
+.cbtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.cbtns .btn{padding:11px 20px;font-size:13.5px}
+.cbtns .btn svg{width:16px;height:16px}
+
+/* ============================================================
+   RSVP FORM
+   ============================================================ */
+.rsvp-sec{background:linear-gradient(180deg,transparent,rgba(200,162,74,.1),transparent)}
+form{display:grid;gap:16px;margin-top:4px}
+.row2{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:620px){.row2{grid-template-columns:1fr 1fr}}
+.field{position:relative;display:flex;flex-direction:column;gap:7px}
+.field label{font-family:var(--bn);font-size:13px;color:var(--gold-dp);
+  letter-spacing:.05em;font-weight:600}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border-radius:12px;
+  border:1px solid rgba(200,162,74,.55);background:rgba(255,255,255,.8);
+  font-family:var(--bn);font-size:15.5px;color:var(--ink);
+  transition:border-color .25s,box-shadow .25s,background .25s;
+}
+.field textarea{min-height:104px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:0;border-color:var(--maroon-2);background:#fff;
+  box-shadow:0 0 0 4px rgba(123,30,43,.1);
+}
+.field select{appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239A7526' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:18px;padding-right:42px}
+.submit{
+  margin-top:6px;padding:16px;border:0;border-radius:999px;cursor:pointer;
+  background:linear-gradient(135deg,var(--gold-lt),var(--gold),var(--gold-dp));
+  color:var(--maroon-deep);font-family:var(--bn);font-weight:700;font-size:16px;
+  box-shadow:0 14px 32px rgba(154,117,38,.34);
+  transition:transform .25s ease,filter .25s ease;
+}
+.submit:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.formnote{font-family:var(--bn);font-size:12.5px;color:var(--ink);opacity:.6;text-align:center}
+.thanks{
+  display:none;text-align:center;padding:30px 10px;
+}
+.thanks.on{display:block;animation:pop .6s cubic-bezier(.2,1.2,.3,1)}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.thanks svg{width:62px;height:62px;color:var(--emerald);margin-bottom:12px}
+.thanks h3{font-family:var(--bn-serif);font-size:clamp(20px,5.4vw,27px);color:var(--maroon)}
+.thanks p{font-family:var(--bn);font-size:15px;opacity:.78;margin-top:8px}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{
+  text-align:center;padding:60px 20px 46px;
+  background:linear-gradient(180deg,transparent,rgba(94,20,32,.07));
+}
+footer .fn{font-family:var(--script);font-size:clamp(32px,9vw,52px);color:var(--maroon);line-height:1.1}
+footer .fs{font-family:var(--bn);font-size:14px;color:var(--ink);opacity:.72;margin-top:12px}
+footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--gold-dp);margin-top:26px}
+
+/* music toggle */
+.music{
+  position:fixed;right:16px;bottom:16px;z-index:40;
+  width:48px;height:48px;border-radius:50%;cursor:pointer;border:1px solid rgba(200,162,74,.6);
+  background:rgba(94,20,32,.9);color:var(--gold-lt);
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.26);
+  transition:transform .25s ease;
+}
+.music:hover{transform:scale(1.08)}
+.music svg{width:21px;height:21px}
+.music.playing svg{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- ================= FALLING PETALS ================= -->
+<canvas id="petals"></canvas>
+
+<!-- ================= OPENING ENVELOPE ================= -->
+<div id="gate">
+  <div class="glow"></div>
+  <div class="mandala m1"></div>
+  <div class="mandala m2"></div>
+
+  <p class="gate-sub bn">বিসমিল্লাহির রাহমানির রাহিম</p>
+
+  <div class="envelope" id="env">
+    <div class="env-body"></div>
+    <div class="env-pocket"></div>
+    <div class="env-card"><span>Safaet &amp; Rinvi</span></div>
+    <div class="env-flap"></div>
+    <div class="seal">S&amp;R</div>
+  </div>
+
+  <h1 class="gate-names">Safaet &amp; Rinvi
+    <small>Wedding Reception</small>
+  </h1>
+  <p class="gate-sub bn">২১ ডিসেম্বর ২০২৬ • গাইবান্ধা</p>
+
+  <button class="btn-open" id="openBtn">আমন্ত্রণপত্র খুলুন &nbsp;→</button>
+</div>
+
+<!-- ================= INVITATION ================= -->
+<main id="invite">
+
+  <!-- ---------- HERO ---------- -->
+  <section class="hero">
+    <div class="hero-arch"></div>
+
+    <p class="bismillah reveal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <p class="kicker bn reveal d1">উভয় পরিবারের পক্ষ থেকে সাদর আমন্ত্রণ</p>
+
+    <!-- ===== CARTOON COUPLE (hand-drawn SVG) ===== -->
+    <svg class="couple-art reveal d2" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartoon illustration of the bride and groom">
+      <defs>
+        <linearGradient id="gSher" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#E7D3B0"/>
+        </linearGradient>
+        <linearGradient id="gSaree" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C0203A"/><stop offset="1" stop-color="#6E1322"/>
+        </linearGradient>
+        <linearGradient id="gVeil" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#D4304A" stop-opacity=".95"/><stop offset="1" stop-color="#8E1A2A" stop-opacity=".95"/>
+        </linearGradient>
+        <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F3DFA8"/><stop offset=".5" stop-color="#C8A24A"/><stop offset="1" stop-color="#9A7526"/>
+        </linearGradient>
+        <linearGradient id="gPagri" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#8E2234"/><stop offset="1" stop-color="#5E1420"/>
+        </linearGradient>
+        <radialGradient id="gHalo" cx="50%" cy="45%" r="55%">
+          <stop offset="0" stop-color="#F2DCA6" stop-opacity=".55"/><stop offset="1" stop-color="#F2DCA6" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#5E1420" flood-opacity=".18"/>
+        </filter>
+      </defs>
+
+      <!-- glow halo -->
+      <ellipse cx="220" cy="170" rx="195" ry="155" fill="url(#gHalo)"/>
+
+      <!-- floral arch -->
+      <g opacity=".92" transform="translate(220,172) scale(1.1) translate(-220,-172)">
+        <path d="M58,310 C46,190 120,66 220,60 C320,66 394,190 382,310"
+              fill="none" stroke="#C8A24A" stroke-width="2.4" stroke-dasharray="1 10" stroke-linecap="round" opacity=".7"/>
+        <g id="blooms">
+          <g transform="translate(66,286)"><circle r="11" fill="#E8893F"/><circle r="5" fill="#F7C96B"/></g>
+          <g transform="translate(58,240)"><circle r="8.5" fill="#C0203A"/><circle r="3.6" fill="#F7DCE0"/></g>
+          <g transform="translate(70,196)"><circle r="10" fill="#F4EDE0"/><circle r="4.4" fill="#E8B23F"/></g>
+          <g transform="translate(92,152)"><circle r="9" fill="#E8893F"/><circle r="4" fill="#FBE3A8"/></g>
+          <g transform="translate(124,114)"><circle r="11" fill="#C0203A"/><circle r="4.8" fill="#F7DCE0"/></g>
+          <g transform="translate(166,86)"><circle r="8.5" fill="#F4EDE0"/><circle r="3.8" fill="#E8B23F"/></g>
+          <g transform="translate(220,74)"><circle r="12" fill="#E8893F"/><circle r="5.4" fill="#FBE3A8"/></g>
+          <g transform="translate(274,86)"><circle r="8.5" fill="#F4EDE0"/><circle r="3.8" fill="#E8B23F"/></g>
+          <g transform="translate(316,114)"><circle r="11" fill="#C0203A"/><circle r="4.8" fill="#F7DCE0"/></g>
+          <g transform="translate(348,152)"><circle r="9" fill="#E8893F"/><circle r="4" fill="#FBE3A8"/></g>
+          <g transform="translate(370,196)"><circle r="10" fill="#F4EDE0"/><circle r="4.4" fill="#E8B23F"/></g>
+          <g transform="translate(382,240)"><circle r="8.5" fill="#C0203A"/><circle r="3.6" fill="#F7DCE0"/></g>
+          <g transform="translate(374,286)"><circle r="11" fill="#E8893F"/><circle r="5" fill="#F7C96B"/></g>
+          <g transform="translate(104,96)" opacity=".85"><path d="M0,0 q10,-7 18,2 q-10,7 -18,-2z" fill="#2E7D56"/></g>
+          <g transform="translate(336,96)" opacity=".85"><path d="M0,0 q-10,-7 -18,2 q10,7 18,-2z" fill="#2E7D56"/></g>
+        </g>
+      </g>
+
+      <!-- ===== GROOM ===== -->
+      <g filter="url(#soft)">
+        <!-- sherwani -->
+        <path d="M130,208 Q160,186 190,208 L204,332 L116,332 Z" fill="url(#gSher)" stroke="#C8A24A" stroke-width="1.6"/>
+        <!-- maroon shawl -->
+        <path d="M134,206 L150,206 L136,332 L116,332 Z" fill="#7B1E2B" opacity=".92"/>
+        <path d="M186,206 L172,206 L188,332 L206,332 Z" fill="#7B1E2B" opacity=".92"/>
+        <!-- placket + buttons -->
+        <path d="M160,196 L160,332" stroke="#C8A24A" stroke-width="1.4" opacity=".8"/>
+        <circle cx="160" cy="226" r="3" fill="url(#gGold)"/>
+        <circle cx="160" cy="248" r="3" fill="url(#gGold)"/>
+        <circle cx="160" cy="270" r="3" fill="url(#gGold)"/>
+        <!-- collar -->
+        <path d="M144,200 Q160,214 176,200 L172,192 Q160,202 148,192 Z" fill="#F7E9CF" stroke="#C8A24A" stroke-width="1.2"/>
+        <!-- arm toward bride -->
+        <path d="M188,216 Q214,236 222,262" fill="none" stroke="url(#gSher)" stroke-width="17" stroke-linecap="round"/>
+        <path d="M188,216 Q214,236 222,262" fill="none" stroke="#C8A24A" stroke-width="1" opacity=".5" fill-opacity="0"/>
+        <!-- neck -->
+        <rect x="150" y="176" width="20" height="24" rx="9" fill="#E8B88A"/>
+        <!-- head -->
+        <ellipse cx="160" cy="146" rx="34" ry="37" fill="#F0C49A"/>
+        <!-- hair + beard -->
+        <path d="M126,142 Q128,106 160,104 Q192,106 194,142 Q188,124 160,122 Q134,122 126,142Z" fill="#2B1C14"/>
+        <path d="M129,152 Q134,186 160,187 Q186,186 191,152 Q186,172 160,174 Q134,172 129,152Z" fill="#2B1C14" opacity=".85"/>
+        <!-- pagri -->
+        <path d="M122,124 Q132,86 160,84 Q188,86 198,124 Q186,104 160,102 Q134,102 122,124Z" fill="url(#gPagri)"/>
+        <path d="M120,126 Q160,110 200,126 L198,134 Q160,118 122,134Z" fill="url(#gGold)"/>
+        <path d="M196,92 q18,-10 22,10 q-16,6 -22,-10z" fill="url(#gGold)"/>
+        <circle cx="160" cy="97" r="5" fill="url(#gGold)"/>
+        <!-- face -->
+        <path d="M148,146 q5,-5 10,0" fill="none" stroke="#2B1C14" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M164,146 q5,-5 10,0" fill="none" stroke="#2B1C14" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M152,162 q9,8 18,0" fill="none" stroke="#8C4A33" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="140" cy="158" r="5.5" fill="#E79A9A" opacity=".45"/>
+        <circle cx="182" cy="158" r="5.5" fill="#E79A9A" opacity=".45"/>
+      </g>
+
+      <!-- ===== BRIDE ===== -->
+      <g filter="url(#soft)">
+        <!-- saree skirt -->
+        <path d="M252,210 Q282,190 312,210 L334,332 L230,332 Z" fill="url(#gSaree)"/>
+        <path d="M230,332 L334,332 L331,318 L233,318 Z" fill="url(#gGold)" opacity=".9"/>
+        <!-- pleats -->
+        <path d="M268,222 L254,318 M282,216 L282,318 M296,222 L310,318" stroke="#F2DCA6" stroke-width="1.2" opacity=".35" fill="none"/>
+        <!-- arm toward groom -->
+        <path d="M254,218 Q232,238 224,262" fill="none" stroke="url(#gSaree)" stroke-width="16" stroke-linecap="round"/>
+        <!-- neck -->
+        <rect x="273" y="180" width="18" height="24" rx="8" fill="#F0C49A"/>
+        <!-- head -->
+        <ellipse cx="282" cy="150" rx="32" ry="35" fill="#F7D0A8"/>
+        <!-- hair -->
+        <path d="M250,148 Q250,110 282,108 Q314,110 314,148 Q308,126 282,124 Q256,126 250,148Z" fill="#241710"/>
+        <!-- veil / ghomta -->
+        <path d="M246,154 Q244,100 282,96 Q320,100 318,154 Q314,126 282,122 Q250,126 246,154Z" fill="url(#gVeil)"/>
+        <path d="M246,154 Q230,232 236,276 L252,214 Q248,180 250,152Z" fill="url(#gVeil)" opacity=".92"/>
+        <path d="M318,154 Q334,232 328,276 L312,214 Q316,180 314,152Z" fill="url(#gVeil)" opacity=".92"/>
+        <path d="M244,150 Q282,120 320,150" fill="none" stroke="url(#gGold)" stroke-width="3.4"/>
+        <path d="M236,276 L252,214 M328,276 L312,214" stroke="url(#gGold)" stroke-width="2.4" fill="none" opacity=".8"/>
+        <!-- maang tikka -->
+        <path d="M282,104 L282,124" stroke="url(#gGold)" stroke-width="1.8"/>
+        <circle cx="282" cy="128" r="4.6" fill="url(#gGold)"/>
+        <circle cx="282" cy="102" r="3.4" fill="url(#gGold)"/>
+        <!-- earrings -->
+        <circle cx="252" cy="160" r="4" fill="url(#gGold)"/><circle cx="252" cy="170" r="2.6" fill="url(#gGold)"/>
+        <circle cx="312" cy="160" r="4" fill="url(#gGold)"/><circle cx="312" cy="170" r="2.6" fill="url(#gGold)"/>
+        <!-- nose ring -->
+        <circle cx="272" cy="158" r="5" fill="none" stroke="url(#gGold)" stroke-width="2"/>
+        <!-- necklace -->
+        <path d="M266,198 q16,16 32,0" fill="none" stroke="url(#gGold)" stroke-width="3"/>
+        <circle cx="282" cy="206" r="3.6" fill="url(#gGold)"/>
+        <!-- face -->
+        <path d="M270,150 q5,-5 10,0" fill="none" stroke="#241710" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M286,150 q5,-5 10,0" fill="none" stroke="#241710" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M274,166 q8,7 16,0" fill="none" stroke="#B2455A" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="263" cy="162" r="5.5" fill="#E8798C" opacity=".45"/>
+        <circle cx="301" cy="162" r="5.5" fill="#E8798C" opacity=".45"/>
+      </g>
+
+      <!-- joined hands + heart -->
+      <ellipse cx="222" cy="264" rx="11" ry="9" fill="#F0C49A" stroke="#C8A24A" stroke-width="1.2"/>
+      <g id="heart">
+        <path d="M222,246 c-8,-12 -22,-6 -22,5 c0,10 14,17 22,24 c8,-7 22,-14 22,-24 c0,-11 -14,-17 -22,-5z"
+              fill="#C0203A" transform="translate(0,-34) scale(.62)" transform-origin="222 246"/>
+      </g>
+      <g opacity=".9">
+        <circle cx="196" cy="206" r="2.6" fill="#C8A24A"/>
+        <circle cx="250" cy="200" r="2.2" fill="#C8A24A"/>
+        <circle cx="236" cy="226" r="1.8" fill="#C0203A"/>
+      </g>
+    </svg>
+
+    <div class="names reveal d3">
+      <div class="n">Safaet</div>
+      <span class="amp">&amp;</span>
+      <div class="n">Rinvi</div>
+      <p class="bnname bn-s">মোঃ সাফায়েত জাহাঙ্গীর &nbsp;ও&nbsp; সুমাইয়া সিদ্দিকী রিনভি</p>
+    </div>
+
+    <p class="tag reveal d4">Wedding Reception</p>
+
+    <div class="datechip reveal d4">
+      <b>21</b><s></s>
+      <span class="bn">ডিসেম্বর<br>২০২৬ • সোমবার</span><s></s>
+      <b>1<small style="font-size:.6em">PM</small></b>
+    </div>
+
+    <div class="scrollcue reveal d4"><i></i><span class="bn">নিচে স্ক্রল করুন</span></div>
+  </section>
+
+  <!-- ---------- QUOTE ---------- -->
+  <section>
+    <div class="wrap quote-box reveal">
+      <p class="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+      <p class="tr bn">“আর তাঁর নিদর্শনাবলীর মধ্যে রয়েছে যে, তিনি তোমাদের জন্য তোমাদের মধ্য থেকেই সঙ্গিনী সৃষ্টি করেছেন, যাতে তোমরা তাদের কাছে প্রশান্তি পাও। আর তিনি তোমাদের মধ্যে ভালোবাসা ও দয়া সৃষ্টি করেছেন।”</p>
+      <p class="src">Surah Ar-Rum · 30:21</p>
+    </div>
+  </section>
+
+  <!-- ---------- FAMILIES ---------- -->
+  <section>
+    <div class="wrap">
+      <div class="center reveal">
+        <h2 class="title bn-s">দুই পরিবারের আনন্দ<span class="en">With Our Families</span></h2>
+        <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 10l-5.4 3.9L17.6 21 12 17l-5.6 4 2-7.1L3 10l6.8-1.7z"/></svg><i></i></div>
+      </div>
+      <div class="grid2">
+        <div class="card fam reveal d1 tilt">
+          <svg class="corner c1" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+          <svg class="corner c2" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+          <h3>Groom · বর</h3>
+          <p class="bn-s">মোঃ সাফায়েত জাহাঙ্গীর<span>Md Safaet Zahangir</span></p>
+          <p class="rel bn">পুত্র —<br><b>জনাব মোঃ জাহাঙ্গীর কবীর</b><br>ও<br><b>শিরিনা আক্তার</b></p>
+        </div>
+        <div class="card fam reveal d2 tilt">
+          <svg class="corner c1" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+          <svg class="corner c2" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+          <h3>Bride · কনে</h3>
+          <p class="bn-s">সুমাইয়া সিদ্দিকী রিনভি<span>Sumaiya Siddiqui Rinvi</span></p>
+          <p class="rel bn">কন্যা —<br><b>জনাব সিদ্দিকুর রহমান আনার</b><br>ও<br><b>নার্গিস কলি সিদ্দিকী</b></p>
+        </div>
+      </div>
+      <p class="center bn reveal d3" style="margin-top:30px;font-size:16px;opacity:.82;line-height:2">
+        আপনার/আপনাদের শুভ উপস্থিতি আমাদের এই আনন্দ-আয়োজনকে<br>পূর্ণতা দেবে ও আনন্দ বহুগুণ বাড়িয়ে দেবে।
+      </p>
+    </div>
+  </section>
+
+  <!-- ---------- COUNTDOWN ---------- -->
+  <section>
+    <div class="wrap center reveal">
+      <h2 class="title bn-s">আর মাত্র<span class="en">Counting Down</span></h2>
+      <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 2a8 8 0 110 16 8 8 0 010-16zm1 3h-2v6h5v-2h-3z"/></svg><i></i></div>
+      <div class="cd" id="cd">
+        <div class="u"><b id="dd">00</b><span class="bn">দিন</span></div>
+        <div class="u"><b id="hh">00</b><span class="bn">ঘণ্টা</span></div>
+        <div class="u"><b id="mm">00</b><span class="bn">মিনিট</span></div>
+        <div class="u"><b id="ss">00</b><span class="bn">সেকেন্ড</span></div>
+      </div>
+      <p class="cd-done bn-s" id="cdDone" style="display:none">আজই সেই শুভদিন — আপনাদের অপেক্ষায়!</p>
+    </div>
+  </section>
+
+  <!-- ---------- EVENT DETAILS ---------- -->
+  <section>
+    <div class="wrap">
+      <div class="center reveal">
+        <h2 class="title bn-s">অনুষ্ঠানের বিবরণ<span class="en">The Details</span></h2>
+        <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.6-7-10a7 7 0 1114 0c0 5.4-7 10-7 10zm0-7.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg><i></i></div>
+      </div>
+      <div class="det">
+        <div class="box reveal d1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+          <h4>Date · তারিখ</h4>
+          <p class="bn-s">২১ ডিসেম্বর ২০২৬<em>Monday, 21 December 2026</em></p>
+        </div>
+        <div class="box reveal d2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h4>Time · সময়</h4>
+          <p class="bn-s">দুপুর ১টা — বিকাল ৫টা<em>Lunch · 1:00 PM – 5:00 PM</em></p>
+        </div>
+        <div class="box reveal d3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.6-7-10a7 7 0 1114 0c0 5.4-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+          <h4>Venue · স্থান</h4>
+          <p class="bn-s">গ্রুমস প্যালেস<em>Groom's Palace, College Hostel Road, Thanapara, Gaibandha</em></p>
+        </div>
+      </div>
+
+      <div class="actions reveal d4">
+        <a class="btn solid" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/dir/?api=1&amp;destination=Grooms%20Palace%2C%20College%20Hostel%20Road%2C%20Thanapara%2C%20Gaibandha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.6-7-10a7 7 0 1114 0c0 5.4-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+          ভেন্যুর দিকনির্দেশনা
+        </a>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Safaet%20%26%20Rinvi%20-%20Wedding%20Reception&amp;dates=20261221T070000Z%2F20261221T110000Z&amp;details=Groom%27s%20Palace%2C%20College%20Hostel%20Road%2C%20Thanapara%2C%20Gaibandha&amp;location=Grooms%20Palace%2C%20Thanapara%2C%20Gaibandha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+          ক্যালেন্ডারে যোগ করুন
+        </a>
+        <a class="btn" href="tel:+8801312721343">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+          <span dir="ltr">01312-721343</span>
+        </a>
+        <button class="btn" id="shareBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+          <span id="shareTxt">আমন্ত্রণ শেয়ার করুন</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- MAP ---------- -->
+  <section style="padding-top:0">
+    <div class="wrap reveal">
+      <div class="mapwrap">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Venue map"
+          src="https://www.google.com/maps?q=Grooms%20Palace%2C%20College%20Hostel%20Road%2C%20Thanapara%2C%20Gaibandha%2C%20Bangladesh&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <!-- ============================================================
+       📞  যোগাযোগ নম্বর এখানে বদলাবেন
+       ------------------------------------------------------------
+       একটি কার্ডে ৩ জায়গায় নম্বর আছে:
+         1) href="tel:+8801312721343"          → কল করার লিংক
+         2) <a class="num" ...>01312-721343    → বড় করে যেটা দেখা যায়
+         3) href="https://wa.me/8801312721343" → হোয়াটসঅ্যাপ লিংক
+       নিয়ম: tel: আর wa.me তে ০ বাদ দিয়ে 880 বসে।
+         01312721343  →  +8801312721343   (tel)
+                      →  8801312721343    (wa.me, + ছাড়া)
+       আরও নম্বর লাগলে নিচের <div class="ccard"> ... </div> পুরোটা
+       কপি করে পেস্ট করে নাম-নম্বর বদলে দিন।
+       ============================================================ -->
+  <section style="padding-top:clamp(40px,9vw,80px)">
+    <div class="wrap">
+      <div class="center reveal">
+        <h2 class="title bn-s">যোগাযোগ<span class="en">Contact</span></h2>
+        <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.6 3.6 1 1 0 01-.25 1z"/></svg><i></i></div>
+        <p class="bn" style="opacity:.78;margin-bottom:28px;font-size:15.5px">
+          যেকোনো প্রয়োজনে সরাসরি কল বা হোয়াটসঅ্যাপ করতে পারেন
+        </p>
+      </div>
+
+      <div class="contacts">
+
+        <div class="ccard reveal d1">
+          <span class="role">বর পক্ষ · Groom's Side</span>
+          <span class="who bn-s">মোঃ সাফায়েত জাহাঙ্গীর<em>Md Safaet Zahangir</em></span>
+          <a class="num" href="tel:+8801312721343" dir="ltr">01312-721343</a>
+          <div class="cbtns">
+            <a class="btn solid" href="tel:+8801312721343">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+              কল করুন
+            </a>
+            <a class="btn" href="https://wa.me/8801312721343" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5 0a6.7 6.7 0 01-2-1.2 7.4 7.4 0 01-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5.2-.4v-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006 9.3a4.9 4.9 0 001 2.6 11 11 0 004.3 3.8 9.7 9.7 0 001.4.5 3.5 3.5 0 001.6.1 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.2-1.2c-.1-.1-.2-.2-.4-.3z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== দ্বিতীয় নম্বর লাগলে নিচের ৪টি লাইনের কমেন্ট চিহ্ন সরিয়ে দিন =====
+        <div class="ccard reveal d2">
+          <span class="role">কনে পক্ষ · Bride's Side</span>
+          <span class="who bn-s">নাম লিখুন<em>Name in English</em></span>
+          <a class="num" href="tel:+8801XXXXXXXXX" dir="ltr">01XXX-XXXXXX</a>
+          <div class="cbtns">
+            <a class="btn solid" href="tel:+8801XXXXXXXXX">কল করুন</a>
+            <a class="btn" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        ===== এই লাইন পর্যন্ত ===== -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- RSVP ---------- -->
+  <section class="rsvp-sec">
+    <div class="wrap">
+      <div class="center reveal">
+        <h2 class="title bn-s">দাওয়াত কবুল করুন<span class="en">RSVP</span></h2>
+        <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4.2l-8 5-8-5V6l8 5 8-5z"/></svg><i></i></div>
+        <p class="bn" style="opacity:.78;margin-bottom:26px;font-size:15.5px">
+          আসছেন কিনা জানিয়ে দিন — আপনাদের জন্য আসন ও আপ্যায়নের ব্যবস্থা করতে সুবিধা হবে।
+        </p>
+      </div>
+
+      <div class="card reveal d1" id="formCard">
+        <svg class="corner c1" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+        <svg class="corner c4" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14C2 7 7 2 14 2M2 26V8M26 2H8"/></svg>
+
+        <form id="rsvpForm" autocomplete="on">
+          <div class="row2">
+            <div class="field">
+              <label for="f_name">আপনার নাম <span style="color:#B3182B">*</span></label>
+              <input id="f_name" name="name" type="text" required placeholder="পুরো নাম লিখুন">
+            </div>
+            <div class="field">
+              <label for="f_phone">মোবাইল নম্বর <span style="color:#B3182B">*</span></label>
+              <input id="f_phone" name="phone" type="tel" required inputmode="tel" placeholder="01XXXXXXXXX">
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="f_attend">আপনি কি আসছেন? <span style="color:#B3182B">*</span></label>
+              <select id="f_attend" name="attending" required>
+                <option value="">— নির্বাচন করুন —</option>
+                <option value="Yes">হ্যাঁ, ইনশাআল্লাহ আসছি</option>
+                <option value="No">দুঃখিত, আসতে পারছি না</option>
+                <option value="Maybe">চেষ্টা করব</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f_guests">কতজন আসবেন?</label>
+              <select id="f_guests" name="guests">
+                <option value="1">১ জন</option>
+                <option value="2" selected>২ জন</option>
+                <option value="3">৩ জন</option>
+                <option value="4">৪ জন</option>
+                <option value="5">৫ জন</option>
+                <option value="6+">৬ জন বা তার বেশি</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f_side">আপনি কোন পক্ষের অতিথি?</label>
+            <select id="f_side" name="side">
+              <option value="Groom">বর পক্ষ (Safaet)</option>
+              <option value="Bride">কনে পক্ষ (Rinvi)</option>
+              <option value="Both">উভয় পক্ষের</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f_msg">শুভেচ্ছা বার্তা (ঐচ্ছিক)</label>
+            <textarea id="f_msg" name="message" placeholder="নবদম্পতির জন্য আপনার দোয়া ও শুভকামনা লিখুন..."></textarea>
+          </div>
+          <button class="submit bn" type="submit" id="submitBtn">দাওয়াত কবুল করছি ✦</button>
+          <p class="formnote bn">আপনার তথ্য শুধুমাত্র আয়োজনের প্রয়োজনে ব্যবহার করা হবে।</p>
+        </form>
+
+        <div class="thanks" id="thanks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+          <h3 class="bn-s">জাজাকাল্লাহু খাইরান!</h3>
+          <p class="bn">আপনার উত্তর আমরা পেয়েছি।<br>২১ ডিসেম্বর আপনার অপেক্ষায় রইলাম ইনশাআল্লাহ।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    <div class="reveal">
+      <p class="fn">Safaet &amp; Rinvi</p>
+      <p class="fs bn">২১ ডিসেম্বর ২০২৬ • গ্রুমস প্যালেস, থানাপাড়া, গাইবান্ধা</p>
+      <p class="fs bn" style="margin-top:18px">ইতি —<br>মোঃ সাফায়েত জাহাঙ্গীর ও পরিবারবর্গ</p>
+      <p class="fs bn" style="margin-top:10px">যোগাযোগ —
+        <a href="tel:+8801312721343" dir="ltr" style="color:var(--maroon);font-family:var(--serif);font-weight:600;letter-spacing:.05em;text-decoration:none">01312-721343</a>
+      </p>
+      <p class="cr">Made with love</p>
+    </div>
+  </footer>
+</main>
+
+<button class="music" id="musicBtn" title="Music" aria-label="Toggle music">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+</button>
+<audio id="bgm" loop preload="none" src="music.mp3"></audio>
+
+<script>
+/* ============================================================
+   ⚙️  SETTINGS — এই অংশটুকুই শুধু বদলাতে হবে
+   ============================================================ */
+const CONFIG = {
+  /* Paste your Google Apps Script Web-App URL between the quotes.
+     Leave it empty ("") to test the form without saving anything. */
+  SHEET_URL : "https://script.google.com/macros/s/AKfycbzVe_C0UPHb4N-gbFKIUdmuuGRGblovgvrcFofcXhWXd0wvjxt5ij3nlEOIarO7Lro/exec",
+
+  /* Event start — year, month(0=Jan … 11=Dec), day, hour, minute  */
+  EVENT_DATE: new Date("2026-12-21T13:00:00+06:00"),
+
+  SHARE_TEXT: "আসসালামু আলাইকুম! আমাদের বৌভাত অনুষ্ঠানে আপনাকে সাদর আমন্ত্রণ — ২১ ডিসেম্বর ২০২৬, গ্রুমস প্যালেস, থানাপাড়া, গাইবান্ধা।"
+};
+
+/* ============================================================
+   1. OPENING ENVELOPE
+   ============================================================ */
+(function(){
+  const gate = document.getElementById('gate');
+  const btn  = document.getElementById('openBtn');
+  const main = document.getElementById('invite');
+
+  function open(){
+    if(gate.classList.contains('anim')) return;
+    gate.classList.add('anim');
+    burst();
+    setTimeout(()=>{
+      gate.classList.add('open');
+      document.body.classList.remove('locked');
+      main.classList.add('show');
+      revealNow();
+      tryMusic();
+    },1500);
+    setTimeout(()=>{ gate.style.display='none'; },2700);
+  }
+  btn.addEventListener('click', open);
+  document.getElementById('env').addEventListener('click', open);
+})();
+
+/* ============================================================
+   2. FALLING PETALS (canvas)
+   ============================================================ */
+let burst = ()=>{};
+(function(){
+  const cv = document.getElementById('petals');
+  const ctx = cv.getContext('2d');
+  let W,H,DPR, parts=[];
+  const COLORS=['#E8893F','#C0203A','#F2DCA6','#F4EDE0','#E8B23F','#D98A8A'];
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function size(){
+    DPR = Math.min(window.devicePixelRatio||1, 2);
+    W = cv.width  = innerWidth  * DPR;
+    H = cv.height = innerHeight * DPR;
+    cv.style.width = innerWidth+'px';
+    cv.style.height= innerHeight+'px';
+  }
+  size(); addEventListener('resize', size);
+
+  function make(x,y,fast){
+    return {
+      x: x!==undefined ? x*DPR : Math.random()*W,
+      y: y!==undefined ? y*DPR : -Math.random()*H*0.4,
+      r: (3.6+Math.random()*4.6)*DPR,
+      vy:((fast?2.4:0.5)+Math.random()*1.3)*DPR,
+      vx:(Math.random()-0.5)*0.9*DPR,
+      a: Math.random()*Math.PI*2,
+      va:(Math.random()-0.5)*0.045,
+      sw: 0.4+Math.random()*0.7,
+      c: COLORS[(Math.random()*COLORS.length)|0],
+      o: 0.3+Math.random()*0.33
+    };
+  }
+  const N = innerWidth < 600 ? 22 : 36;
+  for(let i=0;i<N;i++) parts.push(make());
+
+  burst = function(){
+    for(let i=0;i<26;i++) parts.push(make(innerWidth/2+(Math.random()-.5)*220, innerHeight*0.42, true));
+  };
+
+  function petal(p){
+    ctx.save();
+    ctx.translate(p.x,p.y); ctx.rotate(p.a);
+    ctx.scale(1, Math.max(0.25, Math.abs(Math.sin(p.a*0.9))*p.sw+0.3));
+    ctx.globalAlpha = p.o;
+    ctx.fillStyle = p.c;
+    ctx.beginPath();
+    ctx.ellipse(0,0,p.r,p.r*0.62,0,0,Math.PI*2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function loop(){
+    ctx.clearRect(0,0,W,H);
+    for(const p of parts){
+      p.y += p.vy; p.x += p.vx + Math.sin(p.y*0.006)*0.5*DPR; p.a += p.va;
+      if(p.y > H + 40*DPR){ p.y = -20*DPR; p.x = Math.random()*W; }
+    }
+    if(parts.length > N+60) parts.splice(0, parts.length-(N+60));
+    parts.forEach(petal);
+    requestAnimationFrame(loop);
+  }
+  if(!reduce) loop();
+})();
+
+/* ============================================================
+   3. SCROLL REVEAL
+   ============================================================ */
+let revealNow = ()=>{};
+(function(){
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(el=>io.observe(el));
+  revealNow = ()=>{
+    document.querySelectorAll('.hero .reveal').forEach(el=>el.classList.add('in'));
+  };
+})();
+
+/* ============================================================
+   4. COUNTDOWN
+   ============================================================ */
+(function(){
+  const bn = n => String(n).padStart(2,'0');
+  const dd=document.getElementById('dd'),hh=document.getElementById('hh'),
+        mm=document.getElementById('mm'),ss=document.getElementById('ss');
+  function tick(){
+    const diff = CONFIG.EVENT_DATE - new Date();
+    if(diff <= 0){
+      document.getElementById('cd').style.display='none';
+      document.getElementById('cdDone').style.display='block';
+      return;
+    }
+    const s = Math.floor(diff/1000);
+    dd.textContent = bn(Math.floor(s/86400));
+    hh.textContent = bn(Math.floor(s%86400/3600));
+    mm.textContent = bn(Math.floor(s%3600/60));
+    ss.textContent = bn(s%60);
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ============================================================
+   5. 3D TILT ON CARDS
+   ============================================================ */
+(function(){
+  if(window.matchMedia('(hover:none)').matches) return;
+  document.querySelectorAll('.tilt').forEach(card=>{
+    card.addEventListener('mousemove', e=>{
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left)/r.width - .5;
+      const py = (e.clientY - r.top)/r.height - .5;
+      card.style.transform = `perspective(900px) rotateY(${px*7}deg) rotateX(${-py*7}deg) translateY(-5px)`;
+      card.style.boxShadow = '0 26px 60px rgba(58,11,20,.22)';
+    });
+    card.addEventListener('mouseleave', ()=>{ card.style.transform=''; card.style.boxShadow=''; });
+  });
+})();
+
+/* ============================================================
+   6. SHARE
+   ============================================================ */
+(function(){
+  const b = document.getElementById('shareBtn'), t = document.getElementById('shareTxt');
+  b.addEventListener('click', async ()=>{
+    const data = { title:'Safaet & Rinvi — Wedding Reception', text:CONFIG.SHARE_TEXT, url:location.href };
+    if(navigator.share){ try{ await navigator.share(data); return; }catch(e){} }
+    try{
+      await navigator.clipboard.writeText(CONFIG.SHARE_TEXT+' '+location.href);
+      t.textContent='লিংক কপি হয়েছে ✓';
+      setTimeout(()=>t.textContent='আমন্ত্রণ শেয়ার করুন',2200);
+    }catch(e){
+      window.open('https://wa.me/?text='+encodeURIComponent(CONFIG.SHARE_TEXT+' '+location.href),'_blank');
+    }
+  });
+})();
+
+/* ============================================================
+   7. BACKGROUND MUSIC  (optional — add music.mp3 to the folder)
+   ============================================================ */
+let tryMusic = ()=>{};
+(function(){
+  const a = document.getElementById('bgm'), b = document.getElementById('musicBtn');
+  let ok = true;
+  a.addEventListener('error', ()=>{ ok=false; b.style.display='none'; });
+  a.volume = 0.35;
+  tryMusic = ()=>{ if(!ok) return; a.play().then(()=>b.classList.add('playing')).catch(()=>{}); };
+  b.addEventListener('click', ()=>{
+    if(a.paused){ a.play().then(()=>b.classList.add('playing')).catch(()=>{}); }
+    else { a.pause(); b.classList.remove('playing'); }
+  });
+})();
+
+/* ============================================================
+   8. RSVP  →  GOOGLE SHEET
+   ============================================================ */
+(function(){
+  const form = document.getElementById('rsvpForm');
+  const btn  = document.getElementById('submitBtn');
+  const ok   = document.getElementById('thanks');
+
+  form.addEventListener('submit', async e=>{
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'পাঠানো হচ্ছে...';
+
+    /* বাংলা সংখ্যা লিখলেও শিটে ইংরেজি সংখ্যায় সেভ হবে */
+    const toEn = str => String(str).replace(/[\u09E6-\u09EF]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
+
+    const payload = {
+      name     : form.name.value.trim(),
+      phone    : toEn(form.phone.value).replace(/[^\d+]/g,''),
+      attending: form.attending.value,
+      guests   : form.guests.value,
+      side     : form.side.value,
+      message  : form.message.value.trim(),
+      page     : location.href
+    };
+
+    const url = CONFIG.SHEET_URL;
+    if(url && url.indexOf('http') === 0){
+      /* no-cors + text/plain = কোনো CORS ঝামেলা নেই, এবং একবারই পাঠায়
+         (আগে দুইবার পাঠানোয় শিটে ডুপ্লিকেট রো পড়ার ঝুঁকি ছিল) */
+      try{
+        await fetch(url, {
+          method : 'POST',
+          mode   : 'no-cors',
+          headers: { 'Content-Type':'text/plain;charset=utf-8' },
+          body   : JSON.stringify(payload)
+        });
+      }catch(err){ console.warn('RSVP send failed', err); }
+    }else{
+      console.log('RSVP (not saved — SHEET_URL is empty):', payload);
+    }
+
+    form.style.display = 'none';
+    ok.classList.add('on');
+    burst();
+    ok.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
