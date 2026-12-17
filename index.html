@@ -220,21 +220,30 @@ h2.title .en{display:block;font-family:var(--serif);font-size:.42em;
 
 .names{margin-top:4px}
 .names .n{
-  font-family:var(--script);line-height:1.02;
-  font-size:clamp(42px,13vw,86px);
-  background:linear-gradient(100deg,var(--gold-dp) 0%,var(--gold) 22%,#FFF3D2 42%,var(--gold) 60%,var(--gold-dp) 100%);
-  background-size:220% 100%;
+  position:relative;display:inline-block;
+  font-family:var(--script);line-height:1.08;
+  font-size:clamp(50px,15vw,104px);
+  background:linear-gradient(100deg,#7E5512 0%,#B8902F 16%,#F6E2A8 34%,#FFFBEF 44%,#EBCC78 54%,#C8A24A 70%,#7E5512 100%);
+  background-size:230% 100%;
   -webkit-background-clip:text;background-clip:text;color:transparent;
+  /* stroke = অক্ষরগুলো মোটা ও স্পষ্ট দেখায় */
+  -webkit-text-stroke:1.4px rgba(126,85,18,.55);
+  paint-order:stroke fill;
   animation:shimmer 7s linear infinite;
-  filter:drop-shadow(0 2px 2px rgba(94,20,32,.18));
+  filter:
+    drop-shadow(0 1px 0 rgba(255,255,255,.75))
+    drop-shadow(0 3px 2px rgba(94,20,32,.26))
+    drop-shadow(0 10px 22px rgba(154,117,38,.3));
 }
-@keyframes shimmer{to{background-position:220% 0}}
+@keyframes shimmer{to{background-position:230% 0}}
 .names .amp{
-  font-family:var(--script);font-size:clamp(26px,7vw,44px);color:var(--maroon-2);
-  display:block;margin:-2px 0;opacity:.85;
+  font-family:var(--script);font-size:clamp(30px,8vw,52px);color:var(--maroon-2);
+  display:block;margin:-6px 0;opacity:.9;
+  text-shadow:0 2px 3px rgba(94,20,32,.18);
 }
-.names .bnname{font-family:var(--bn-serif);color:var(--maroon);
-  font-size:clamp(15px,4.2vw,20px);margin-top:14px;letter-spacing:.01em}
+.names .bnname{font-family:var(--bn-serif);color:var(--maroon);font-weight:700;
+  font-size:clamp(16px,4.6vw,22px);margin-top:18px;letter-spacing:.01em;
+  text-shadow:0 1px 0 rgba(255,255,255,.7)}
 
 .hero .tag{
   font-family:var(--serif);letter-spacing:.42em;text-transform:uppercase;
@@ -428,7 +437,9 @@ footer{
   text-align:center;padding:60px 20px 46px;
   background:linear-gradient(180deg,transparent,rgba(94,20,32,.07));
 }
-footer .fn{font-family:var(--script);font-size:clamp(32px,9vw,52px);color:var(--maroon);line-height:1.1}
+footer .fn{font-family:var(--script);font-size:clamp(36px,10vw,58px);color:var(--maroon);line-height:1.15;
+  -webkit-text-stroke:.7px rgba(94,20,32,.45);paint-order:stroke fill;
+  text-shadow:0 2px 2px rgba(94,20,32,.14)}
 footer .fs{font-family:var(--bn);font-size:14px;color:var(--ink);opacity:.72;margin-top:12px}
 footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;
   color:var(--gold-dp);margin-top:26px}
@@ -741,9 +752,9 @@ footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-t
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
           ক্যালেন্ডারে যোগ করুন
         </a>
-        <a class="btn" href="tel:+8801312721343">
+        <a class="btn" href="tel:+8801793205061">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
-          <span dir="ltr">01312-721343</span>
+          <span dir="ltr">01793-205061</span>
         </a>
         <button class="btn" id="shareBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
@@ -768,12 +779,12 @@ footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-t
        📞  যোগাযোগ নম্বর এখানে বদলাবেন
        ------------------------------------------------------------
        একটি কার্ডে ৩ জায়গায় নম্বর আছে:
-         1) href="tel:+8801312721343"          → কল করার লিংক
-         2) <a class="num" ...>01312-721343    → বড় করে যেটা দেখা যায়
-         3) href="https://wa.me/8801312721343" → হোয়াটসঅ্যাপ লিংক
+         1) href="tel:+8801793205061"          → কল করার লিংক
+         2) <a class="num" ...>01793-205061    → বড় করে যেটা দেখা যায়
+         3) href="https://wa.me/8801793205061" → হোয়াটসঅ্যাপ লিংক
        নিয়ম: tel: আর wa.me তে ০ বাদ দিয়ে 880 বসে।
-         01312721343  →  +8801312721343   (tel)
-                      →  8801312721343    (wa.me, + ছাড়া)
+         01793205061  →  +8801793205061   (tel)
+                      →  8801793205061    (wa.me, + ছাড়া)
        আরও নম্বর লাগলে নিচের <div class="ccard"> ... </div> পুরোটা
        কপি করে পেস্ট করে নাম-নম্বর বদলে দিন।
        ============================================================ -->
@@ -792,13 +803,13 @@ footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-t
         <div class="ccard reveal d1">
           <span class="role">বর পক্ষ · Groom's Side</span>
           <span class="who bn-s">মোঃ সাফায়েত জাহাঙ্গীর<em>Md Safaet Zahangir</em></span>
-          <a class="num" href="tel:+8801312721343" dir="ltr">01312-721343</a>
+          <a class="num" href="tel:+8801793205061" dir="ltr">01793-205061</a>
           <div class="cbtns">
-            <a class="btn solid" href="tel:+8801312721343">
+            <a class="btn solid" href="tel:+8801793205061">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
               কল করুন
             </a>
-            <a class="btn" href="https://wa.me/8801312721343" target="_blank" rel="noopener">
+            <a class="btn" href="https://wa.me/8801793205061" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5 0a6.7 6.7 0 01-2-1.2 7.4 7.4 0 01-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5.2-.4v-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006 9.3a4.9 4.9 0 001 2.6 11 11 0 004.3 3.8 9.7 9.7 0 001.4.5 3.5 3.5 0 001.6.1 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.2-1.2c-.1-.1-.2-.2-.4-.3z"/></svg>
               WhatsApp
             </a>
@@ -901,7 +912,7 @@ footer .cr{font-family:var(--serif);font-size:11.5px;letter-spacing:.26em;text-t
       <p class="fs bn">২১ ডিসেম্বর ২০২৬ • গ্রুমস প্যালেস, থানাপাড়া, গাইবান্ধা</p>
       <p class="fs bn" style="margin-top:18px">ইতি —<br>মোঃ সাফায়েত জাহাঙ্গীর ও পরিবারবর্গ</p>
       <p class="fs bn" style="margin-top:10px">যোগাযোগ —
-        <a href="tel:+8801312721343" dir="ltr" style="color:var(--maroon);font-family:var(--serif);font-weight:600;letter-spacing:.05em;text-decoration:none">01312-721343</a>
+        <a href="tel:+8801793205061" dir="ltr" style="color:var(--maroon);font-family:var(--serif);font-weight:600;letter-spacing:.05em;text-decoration:none">01793-205061</a>
       </p>
       <p class="cr">Made with love</p>
     </div>
@@ -929,7 +940,7 @@ const CONFIG = {
 };
 
 /* ============================================================
-   1. OPENING ENVELOPE
+   1. OPENING ENVELOPE   
    ============================================================ */
 (function(){
   const gate = document.getElementById('gate');
